@@ -1,0 +1,13 @@
+[package]
+name = "opentelemetry-appender-tracing-example"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+tracing = "0.1"
+tracing-subscriber = {version = "0.3", features = ["env-filter"]}
+opentelemetry = "0.31"
+opentelemetry_sdk = "0.31"
+opentelemetry-appender-tracing = { version = "0.31.1", features = ["experimental_metadata_attributes", "experimental_use_tracing_span_context"] }
+tracing-opentelemetry = "0.32"
+opentelemetry-stdout = "0.31.0"
